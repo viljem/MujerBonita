@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  MujerBonitaDB:
+    image: mysql:latest
+    container_name: MujerBonitaDB
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password
+      MYSQL_DATABASE: mujerbonita_db
+      MYSQL_USER: mujerbonita_user
+      MYSQL_PASSWORD: user_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mujerbonita_data:/var/lib/mysql
+    restart: unless-stopped
+
+volumes:
+  mujerbonita_data:
