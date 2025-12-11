@@ -10,7 +10,7 @@ services:
       MYSQL_USER: mujerbonita_user
       MYSQL_PASSWORD: user_password
     ports:
-      - "3306:3306"
+      - "3307:3306"
     volumes:
       - mujerbonita_data:/var/lib/mysql
     restart: unless-stopped
